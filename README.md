@@ -1,4 +1,4 @@
-Hi Folks 👋
+Hi👋
 
 I'm Anshu, passionate about software development, open-source contributions, and problem-solving. I enjoy exploring new technologies, learning continuously, and building things that make an impact.
 
