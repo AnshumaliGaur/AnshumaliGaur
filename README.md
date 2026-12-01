@@ -1,16 +1,38 @@
-## Hi there 👋
+Hi Folks 👋
+
+I'm Anshu, passionate about software development, open-source contributions, and problem-solving. I enjoy exploring new technologies, learning continuously, and building things that make an impact.
+
+📧 Feel free to contact me
+<p align="left">
+<a href="mailto:anshumaligaur3@gmail.com">
+<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+</p>
+
+💻 LeetCode Profile
+
+<p align="left">
+<a href="https://leetcode.com/u/anshumaligaur3/" target="_blank">
+<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
+</a>
+</p>
+
+🐧 Linux Kernel Contributions
+
+<p align="left">
+<a href="https://lore.kernel.org/all/?q=anshumali+gaur">
+<img src="https://img.shields.io/badge/Linux_Kernel-Patches-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux Kernel Contributions"/>
+</a>
+</p>
+
+🛠️ Tech I've Been Playing With
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=c,cpp,python,java,linux,bash,git,github,vscode&perline=6" />
+</p>
+
+
 
 <!--
-**AnshumaliGaur/AnshumaliGaur** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+**AnshumaliGaur/AnshumaliGaur** is a ✨ special ✨ repository because its README.md appears on your GitHub profile.
 -->
