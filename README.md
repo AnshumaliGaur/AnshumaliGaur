@@ -1,6 +1,7 @@
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,100:ec4899&height=220&section=header&text=Hello%20World!&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%"/>
+</div>
 
 I'm Anshu, passionate about software development, open-source contributions, and problem-solving. I enjoy exploring new technologies, learning continuously, and building things that make an impact.
 
